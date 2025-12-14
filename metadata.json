@@ -1,0 +1,5 @@
+{
+  "name": "BOI Passbook Generator",
+  "description": "A tool to generate realistic-looking Bank of India passbook entry pages in PDF format for prototyping purposes.",
+  "requestFramePermissions": []
+}
